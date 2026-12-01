@@ -1,0 +1,47 @@
+:root {
+  /* Light Cream & Fintech Surfaces */
+  --bg-canvas: #f7f5f0;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f1eee6;
+  --bg-muted-green: #ebf2ee;
+  --bg-muted-green-hover: #e0ebe5;
+
+  /* Typography */
+  --text-primary: #1a221e;
+  --text-secondary: #515f57;
+  --text-muted: #7a867f;
+  --text-on-accent: #ffffff;
+
+  /* Deep Forest Green Accent */
+  --accent-primary: #1b4332;
+  --accent-hover: #143326;
+  --accent-soft: #2d6a4f;
+  --accent-border: #c5d8ce;
+
+  /* Borders & Shadows */
+  --border-subtle: #e4dfd5;
+  --border-strong: #d2ccc0;
+  --shadow-xs: 0 1px 2px rgba(26, 34, 30, 0.04);
+  --shadow-sm: 0 2px 8px rgba(26, 34, 30, 0.05);
+  --shadow-md: 0 8px 24px rgba(26, 34, 30, 0.08);
+
+  /* Semantic Status Colors */
+  --status-success-bg: #e7f3ec;
+  --status-success-text: #1b5e3f;
+  --status-warning-bg: #fcf3e3;
+  --status-warning-text: #945d10;
+  --status-danger-bg: #fceceb;
+  --status-danger-text: #a62c2b;
+  --status-neutral-bg: #efece4;
+  --status-neutral-text: #4a554f;
+
+  /* Layout & Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --sidebar-width: 256px;
+
+  /* Fonts */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', sans-serif;
+}
